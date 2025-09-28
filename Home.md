@@ -5,14 +5,3 @@ Start any project with `Module()`. Separate each argument with commas, except fo
 Also, writing out the argument name (ex. `Assignment(Name='v', Val=Integer(Int=1))`) is optional but if no name of 
 argument is given, that means each argument MUST be in the order defined. See wiki for the order. 
 
-Function `Assignment`:
-Takes `Name` and `Val`
-`Name` -> Name of Variable
-`Val` -> Value of Variable
-
-Function `Integer`:
-Takes `Int`
-`Int` -> Returns the integer passed to this function
-
-Function `String`:
-Takes String
