@@ -15,3 +15,7 @@ Function `PrimitiveWrapper`:
 Function `Exit`:
 * **Takes `Code [DEFAULT ("PrimitiveWrapper(0) -> {Literal:0}")`**
 * **`Code` -> Takes a valid integer and then exits the IDE with that exit code. Calls Python function `system.exit({code})` to perform the IDE termination. If no exit code is given, IDE defaults to 0.**
+
+Function `DisplayContext`:
+* **Does not take any arguments**
+* **Outputs `context`, which is the internal memory hash map for storing all variables and their `["contents"]` or `return type`. Useful for debugging.
