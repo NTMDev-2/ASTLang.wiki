@@ -14,7 +14,7 @@ Module(
   Function3()
 )
 ```
-_Separate each function inside **`Module`** by a comma, except for the last one. Every function should have opening and closing parenthesis_
+_Separate each function inside **`Module`** by a comma, except for the last one. Every function should have opening and closing parenthesis._
 
 ```
 Function1():
@@ -28,4 +28,4 @@ _Separate each parameter inside **`Function1`** by a comma, except for the last 
 MultiStatementParameter = 
 [Function1(), Function2(), Function3()]
 ```
-_When a Multi-Statement Parameter is needed (like **`Body`** in **`Loop`**), create a list using open and closed square brackets
+_When a Multi-Statement Parameter is needed (like **`Body`** in **`Loop`**), create a list using open and closed square brackets, then add your functions. As usual, space each function by a comma except for the last one._
