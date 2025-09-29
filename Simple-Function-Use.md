@@ -8,3 +8,5 @@ Function `FuncCall`:
 
 Function `Print`:
 * **Takes `Contents`, `End [DEFAULT PrimitiveWrapper('\n') -> {Literal:String["NewLine"]}]`
+* **`Contents` -> Takes a valid object `literal`. Must be defined in some context or value. If the given object is not a primitive type, the Python memory location for the object will be printed. Returns the exact object to the caller, that is `return callable Return {From:Self[Name:"Contents"], Receiver:Print}`**
+* **`End` -> Appends text to the end of `Contents`, the prefix of the variable. Returns nothing.**
