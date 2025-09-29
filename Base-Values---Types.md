@@ -13,5 +13,5 @@ Function `PrimitiveWrapper`:
 `PrimitiveWrapper` is used when assigning default values to an argument inside `ASTLang.py`. Also it can be used when the current type of variable is not known since `PrimitiveWrapper` takes any type of variable given to it as long as the variable exists. Note that `PrimitvieWrapper` does accept `NoneType` or `ObjNONE` as a argument.
 
 Function `Exit`:
-* **Takes `ExitCode`**
-* 
+* **Takes `Code [DEFAULT ("PrimitiveWrapper(0) -> {Literal:0}")`**
+* **`Code` -> Takes a valid integer and then exits the IDE with that exit code. Calls Python function `system.exit({code})` to perform the IDE termination. If no exit code is given, IDE defaults to 0.**
