@@ -7,3 +7,25 @@ Module(
 ```
 _Start any project with **`Module`**_
 
+```
+Module(
+  Function1(),
+  Function2(),
+  Function3()
+)
+```
+_Separate each function inside **`Module`** by a comma, except for the last one. Every function should have opening and closing parenthesis_
+
+```
+Function1():
+Parameter1={},
+Parameter2={},
+Parameter3={}
+```
+_Separate each parameter inside **`Function1`** by a comma, except for the last one._
+
+```
+MultiStatementParameter = 
+[Function1(), Function2(), Function3()]
+```
+_When a Multi-Statement Parameter is needed (like **`Body`** in **`Loop`**), create a list using open and closed square brackets
