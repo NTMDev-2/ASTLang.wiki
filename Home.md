@@ -10,3 +10,5 @@ arguments. For Python developers, this is positional arguments.
 Head to [this link](https://onecompiler.com/python/43vrm9dny) if you are currently not on a computer. The mobile console version does not support an IDE. Enter ASTLang code by going to `Line 1171` and enter code there. 
 
 Use `DisplayCreditInfo()` to display credits and `README`.
+
+Purpose: This language was designed as a fun and casual project. However, people can use it to understand the 'behind-the-scenes' of everyday programming languages like Python or Java. 
