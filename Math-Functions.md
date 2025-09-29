@@ -1,4 +1,4 @@
-Some simple math functions. Note that trigonometry and advanced math functions are coming soon. (Post-Milestone, ASTLang 32)
+Some simple math functions.
 
 Function `Abs`:
 * **Takes `Val`**
