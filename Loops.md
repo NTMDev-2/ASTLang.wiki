@@ -7,5 +7,5 @@ Function `Loop`:
 * **`Body` -> Accepts a list with valid ASTLang code inside. As usual, each code `node` must be separated by
 a comma. Body must be given, or can be left as an empty list `[]`. Body returns `return callable Return`.**
 * **`Expression` must be given as a valid conditional statement if `LoopType` is ["while"], and `Expression` returns `return callable Condition`. If not, `Expression` returns _None_.**
-* **`ControlVar` -> Accepts a variable of any name to be the `iterable result` variable. `Iterable` must exist and `Loop` must be able to iterate through it. **
+* **`ControlVar` -> Accepts a variable of any name to be the `iterable result` variable. `Iterable` must exist and `Loop` must be able to iterate through it.**
 
