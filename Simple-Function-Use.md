@@ -17,6 +17,6 @@ Function `Len`:
 
 Function `Max` and `Min`:
 * **Both take `Var`**
-* **`Var` -> Takes a valid `list` object (most preferably). Returns nothing.
+* **`Var` -> Takes a valid `list` object (most preferably). Returns nothing.**
 
 `Max` and `Min` are good for finding out the greatest a smallest item in a list, while `Len` is good for looping and in general finding the length of a `list`, `dict`, `tuple`, or `string`. `Print` is good for displaying the contents of the variable, like a result.
