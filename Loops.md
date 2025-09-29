@@ -12,7 +12,7 @@ a comma. Body must be given, or can be left as an empty list `[]`. Body returns 
 A loop is useful when you want to repeatedly execute the same task. 
 
 Function `Range`:
-* **Takes `BoundMin`, `BoundMax`, `Step [DEFAULT: (1)]`**
+* **Takes `BoundMin`, `BoundMax`, `Step [DEFAULT: PrimitiveWrapper(1) -> {Literal:1}]`**
 * **`BoundMin` -> Takes a valid `Integer` object to be the `minimum` value for `Range`.**
 * **`BoundMax` -> Takes a valid `Integer` object to be the `maximum` value for `Range`.**
 * **`Step` -> Takes a valid `Integer` object to be the `step` of which the interpreter should
