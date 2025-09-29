@@ -8,3 +8,5 @@ argument is given, that means each argument MUST be in the order defined. See wi
 arguments. For Python developers, this is positional arguments.
 
 Head to [this link](https://onecompiler.com/python/43vrm9dny) if you are currently not on a computer. The mobile console version does not support an IDE. Enter ASTLang code by going to `Line 1171` and enter code there. 
+
+Use `DisplayCreditInfo()` to display credits and `README`.
