@@ -1,7 +1,10 @@
 Welcome to the ASTLang wiki!
+This wiki was written by NTMDev and ASTLang contributors.
 The ASTLang wiki will go over how each function works, and will be updated as ASTLang is updated.
 
 Start any project with `Module()`. Separate each argument with commas, except for the last one. 
 Also, writing out the argument name (ex. `Assignment(Name='v', Val=Integer(Int=1))`) is optional but if no name of 
-argument is given, that means each argument MUST be in the order defined. See wiki for the order. 
+argument is given, that means each argument MUST be in the order defined. See wiki for the order of declaring 
+arguments. For Python developers, this is positional arguments.
 
+Head to [this link](https://onecompiler.com/python/43vrm9dny) if you are currently not on a computer. The mobile console version does not support an IDE. Enter ASTLang code by going to `Line 1171` and enter code there. 
