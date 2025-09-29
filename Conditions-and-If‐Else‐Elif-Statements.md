@@ -1,5 +1,9 @@
 Conditionals can be useful for determining how you want your code to execute. 
 
+Function `Boolean`:
+* **Takes `Bool`**
+* **`Bool` -> Takes the string type of booleans `True` and `False`, returns them exactly as defined, that is `return Return {Reciever:Condition}`**
+
 Function `IfCondition`:
 * **Takes `Expression`, `Body`, `ElseBody [DEFAULT ("ObjNONE")]`, `Elif [DEFAULT ("ObjNONE -> {Literal:_None_})]`, `ElifBody [DEFAULT ("ObjNONE -> {Literal:_None_})]`**
 * **`Expression` -> Takes a valid expression and then returns the `Boolean` result of that expression to the `IfCondition` caller. Returns `return Boolean`, and result is `["True", "False"]`**
