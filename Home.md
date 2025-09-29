@@ -7,7 +7,9 @@ Also, writing out the argument name (ex. `Assignment(Name='v', Val=Integer(Int=1
 argument is given, that means each argument MUST be in the order defined. See wiki for the order of declaring 
 arguments. For Python developers, this is positional arguments.
 
-Head to [this link](https://onecompiler.com/python/43vrm9dny) if you are currently not on a computer. The mobile console version does not support an IDE. Enter ASTLang code by going to `Line 1171` and enter code there. 
+Head to [this link](https://onecompiler.com/python/43vrm9dny) if you are currently not on a computer. The mobile console version does not support an IDE. Enter ASTLang code by going to `Line 1171` and enter code there. Head to [this other link](https://github.com/NTMDev-2/ASTLang/blob/main/ASTLang.py#L668) to download the code. 
+
+Note that this is only a wiki and does not explain in depth how each functions WOULD be used, but rather what they do and how they work, and what arguments they take. This is for reference and should not be used as a way to learn ASTLang. 
 
 Use `DisplayCreditInfo()` to display credits and `README`.
 
