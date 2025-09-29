@@ -18,4 +18,4 @@ Function `Exit`:
 
 Function `DisplayContext`:
 * **Does not take any arguments**
-* **Outputs `context`, which is the internal memory hash map for storing all variables and their `["contents"]` or `return type`. Useful for debugging.
+* **Outputs `context`, which is the internal memory hash map for storing all variables and their `["contents"]` or `return type`. Useful for debugging.**
